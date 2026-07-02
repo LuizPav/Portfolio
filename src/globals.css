@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg-primary: var(--bg-primary);
+  --color-bg-secondary: var(--bg-secondary);
+  --color-bg-card: var(--bg-card);
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-accent-primary: var(--accent-primary);
+  --color-accent-secondary: var(--accent-secondary);
+  --color-border-custom: var(--border-custom);
+  --color-glow-color: var(--glow-color);
+  
+  --font-sans: "Outfit", "Inter", system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  /* Default: Dark Theme */
+  --bg-primary: #09090b; /* zinc-950 */
+  --bg-secondary: #121214; /* zinc-900 / dark grey */
+  --bg-card: rgba(18, 18, 20, 0.45);
+  --text-primary: #f4f4f5; /* zinc-100 */
+  --text-secondary: #a1a1aa; /* zinc-400 */
+  --accent-primary: #a855f7; /* violet-500 */
+  --accent-secondary: #6366f1; /* indigo-500 */
+  --border-custom: rgba(63, 63, 70, 0.4);
+  --glow-color: rgba(168, 85, 247, 0.12);
+  
+  color-scheme: dark;
+  scroll-behavior: smooth;
+}
+
+:root.light {
+  /* Light Theme */
+  --bg-primary: #fafafa; /* zinc-50 */
+  --bg-secondary: #f4f4f5; /* zinc-100 */
+  --bg-card: rgba(255, 255, 255, 0.65);
+  --text-primary: #09090b; /* zinc-950 */
+  --text-secondary: #52525b; /* zinc-600 */
+  --accent-primary: #7c3aed; /* violet-600 */
+  --accent-secondary: #4f46e5; /* indigo-600 */
+  --border-custom: rgba(228, 228, 231, 0.8);
+  --glow-color: rgba(124, 58, 237, 0.06);
+
+  color-scheme: light;
+}
+
+/* Custom Base Styles */
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  transition: background-color 0.3s ease, color 0.3s ease;
+  overflow-x: hidden;
+}
+
+/* Custom Scrollbar Styles */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-custom);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-primary);
+}
+
+/* Glassmorphism utility */
+.glass {
+  background-color: var(--bg-card);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--border-custom);
+}
+
+/* Radial Glow utility */
+.radial-glow {
+  background: radial-gradient(circle 400px at var(--x, 0px) var(--y, 0px), var(--glow-color), transparent 80%);
+}
