@@ -17,7 +17,7 @@ export default function ProjectsCarousel({ lang }: { lang: "en" | "pt" }) {
           : "Website oficial do projeto SynesthesiaVision. Funciona como um portal digital para divulgar novidades e atualizações do projeto. Inclui um painel administrativo CRUD seguro no backend para gerentes da equipe.",
       tags: ["React", "Vite", "Tailwind", "Django REST"],
       linkText: lang === "en" ? "Visit Website" : "Visitar Website",
-      linkUrl: "https://labgeo3.recife.ifpe.edu.br/synesthesia",
+      linkUrl: "https://synesthesiavision.com",
       type: "web",
       glowColor: "bg-accent-primary",
     },
